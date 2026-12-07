@@ -1,0 +1,1 @@
+-- Demo trip seed data (prefilled trip for judges). Filled in during the build.
